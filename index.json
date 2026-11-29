@@ -5,7 +5,7 @@
       "id": "lawyer-wps",
       "name": "WPS 办公助手",
       "description": "仅 macOS：AI 在对话中调用本机 WPS，处理 PDF 并操作文字、表格和演示文档。",
-      "version": "0.1.41",
+      "version": "0.1.42",
       "tier": "js",
       "minAppVersion": "1.0.10",
       "sdkVersion": "^0.4.3",
@@ -17,8 +17,8 @@
         "macos"
       ],
       "files": {
-        "manifest.json": "1549b631f8c151ca7b345415cba2bcdb0c76f9285e12f26742c54fae8648377d",
-        "main.js": "92f4e99a9e674dd041d2c2939a69565dc7f054e802b7e3876d9b51847c1da4ae",
+        "manifest.json": "55b77948e7d1c4a90d68914620f593490f6955badbb04af0603654389cf95e25",
+        "main.js": "ddcfbb3072841990f10f0411a20064c1bc434b46b053014e9bd09103e478007c",
         "addon-index.html": "04f82bf9b1aad1cd9284abdd6a44768bd78cbbce6a0fce4f76e4418f83c902ec",
         "addon-main.js": "e4dfb28626b958d8e9485aad3e1bda88905a21317cc5d5c6875f1d0f398c81d0",
         "addon-manifest.xml": "1bd6ea0d022e528e197774416a09e8fc1e0faaefc28bda95b67091068d12001e",
@@ -30,7 +30,7 @@
         "restart-prompt.mjs": "7a8f6f4dac6a87d578d88d708269e2d4cb2beed5ef895fa372de6ff712899342",
         "runner.mjs": "25091e8e785e7efc1f061b6dc58f7ad1790b2aa51b9a9e500935677f70a3c4fd"
       },
-      "notes": "v0.1.41：插件更新后若 WPS 仍在运行旧版办公助手，会主动弹窗说明原因，确认后由 WPS 询问保存、退出并自动重开；系统权限被拒时提示把「文件与文件夹 → LawyerCopilot → WPS Office」先关闭再打开，授权后不用重启客户端。105 项测试通过；重开 WPS 的弹窗流程尚未连真实 WPS 验收。要求 LawyerCopilot 1.0.10 起安装。",
+      "notes": "v0.1.42：wps_status 除 PDF 命令行子命令外，还列出 Word、表格、演示的读写工具名，并附带文字/表格/演示组件连接状态（最多等待约 10 秒，权限被拒时原样给出修复步骤），避免 AI 误判插件不支持 Word。v0.1.41：插件更新后若 WPS 仍在运行旧版办公助手，会主动弹窗说明原因，确认后由 WPS 询问保存、退出并自动重开；系统权限被拒时提示把「文件与文件夹 → LawyerCopilot → WPS Office」先关闭再打开，授权后不用重启客户端。109 项测试通过；新版状态工具与重开 WPS 的弹窗流程尚未连真实 WPS 验收。要求 LawyerCopilot 1.0.10 起安装。",
       "usage": "在对话里直接说「用 WPS 打开这份合同」「把这份扫描件用 WPS 识别成文字」；附加图片后说「用 WPS 识别这张图」。权限开通（仅首次使用或客户端更新后需要）：如果提示没有访问 WPS 的系统权限，打开「系统设置 → 隐私与安全性 → 文件与文件夹」，展开 LawyerCopilot，把「WPS Office」开关打开；已经是打开状态的，先关闭再打开一次。不用重启客户端，回到对话让 AI 重试即可。插件更新后如果弹出「WPS 办公助手已更新」，点「关闭并重开 WPS」，新版本才会生效。"
     },
     {
