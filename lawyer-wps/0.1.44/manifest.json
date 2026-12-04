@@ -1,0 +1,17 @@
+{
+  "id": "lawyer-wps",
+  "name": "WPS 办公助手",
+  "version": "0.1.44",
+  "tier": "js",
+  "sdkVersion": "^0.4.3",
+  "minAppVersion": "1.0.10",
+  "permissions": [
+    "tools",
+    "exec:node"
+  ],
+  "description": "在对话中调用本机 WPS（12.1 及以上）读取、创建和编辑 Word、Excel 与 PDF，包含扫描 PDF OCR。",
+  "requiresWpsMinVersion": {
+    "macos": "12.1.0",
+    "windows": "12.1.0.0"
+  }
+}
