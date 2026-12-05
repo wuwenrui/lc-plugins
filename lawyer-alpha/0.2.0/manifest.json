@@ -1,0 +1,18 @@
+{
+  "id": "lawyer-alpha",
+  "name": "Alpha 法律检索",
+  "version": "0.2.0",
+  "tier": "js",
+  "sdkVersion": "^0.4.8",
+  "minAppVersion": "1.1.12",
+  "permissions": [
+    "storage",
+    "tools",
+    "ui:settings-section",
+    "host:web-login",
+    "network:alphalawyer.cn",
+    "network:iplaw.alphalawyer.cn",
+    "network:pan.alphalawyer.cn"
+  ],
+  "description": "用你自己的 Alpha 账号，在对话里查法规条文原文、类案要点、企业尽调、涉外资料，读自己的资料库、知识库和律管任务，并为起诉状、保全、执行、上诉、投标等备料起草。登录后自动续期，只读，不消耗 Alpha 算力。"
+}
